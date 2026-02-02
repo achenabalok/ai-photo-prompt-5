@@ -1,0 +1,123 @@
+{
+"subject": {
+"description": "Young woman with a voluptuous, exaggerated hourglass figure. She has fair skin and long, straight, dark brown to black hair that falls over her shoulders and down her back. Her facial features are symmetrical with full lips, defined eyebrows, and green-hazel eyes.",
+"apparel": {
+"item": "Spider-Man inspired bodysuit",
+"style": "Halter-neck, high-cut leg openings, sleeveless",
+"color": "Red base with black spider-web pattern and blue trim along the leg openings",
+"details": "Large black spider emblem centered on the chest, fabric stretches tightly across the body emphasizing curves"
+},
+"anatomy_constraints": {
+"body_type": "Curvy, heavy hourglass",
+"bust": "Large, full, and voluminous bust with significant forward projection, tightly contained by the fabric",
+"hips": "Very wide hips and thick thighs, creating a stark ratio with a narrow waist",
+"skin": "Smooth texture with natural skin tone variation"
+}
+},
+"pose": {
+"posture": "Standing upright with weight shifted to the right hip (viewer's left), creating a pelvic tilt. The torso is angled slightly towards the camera.",
+"limbs": {
+"right_arm": "Extended downwards with the hand resting on a granite countertop to the side",
+"left_arm": "Hanging naturally by the side, partially obscured by the hip",
+"head": "Tilted very slightly, facing forward"
+},
+"gaze": "Direct eye contact with the camera, soft and neutral expression"
+},
+"environment": {
+"location": "Indoor bathroom",
+"elements": [
+"Granite or marble countertop with speckled brown and beige pattern (left foreground)",
+"Wooden door with a tall frosted glass panel (right background)",
+"Towel bar (background left)",
+"Neutral cream or off-white walls"
+]
+},
+"camera": {
+"shot_type": "Medium shot (thighs up)",
+"angle": "Eye-level, slightly frontal",
+"focal_length": "50mm to 85mm portrait lens",
+"depth_of_field": "Moderate, keeping the subject sharp while the background is slightly distinct but soft",
+"framing": "Centered subject, vertical orientation"
+},
+"lighting": {
+"type": "Soft, diffuse indoor artificial lighting",
+"direction": "Overhead and slightly frontal",
+"qualities": "Even illumination on the face and body, creating soft shadows under the bust and along the hips, highlighting the contours of the body and the sheen of the fabric",
+"shadows": "Soft, natural occlusion shadows"
+},
+"mood_and_expression": {
+"emotion": "Confident, calm, sultry",
+"atmosphere": "Casual, domestic, intimate"
+},
+"style_and_realism": {
+"aesthetic": "Photorealistic smartphone photography",
+"rendering": "High fidelity, detailed texture on fabric and skin, natural color grading",
+"fidelity": "Unstylized, strictly adhering to physical proportions of the reference"
+},
+"colors_and_tone": {
+"palette": "Primary red of the suit, beige and brown of the granite, warm wood tones, neutral cream walls",
+"contrast": "Natural contrast, not heavily graded",
+"saturation": "Realistic, with the red of the suit being the most vibrant element"
+},
+"quality_and_technical_details": {
+"resolution": "High definition",
+"noise": "Low ISO, minimal grain",
+"sharpness": "Focus on eyes and face, sharp details on the suit pattern"
+},
+"aspect_ratio_and_output": {
+"ratio": "3:4",
+"orientation": "Vertical"
+},
+"controlnet": {
+"pose_control": {
+"model_type": "DWPose",
+"purpose": "Exact skeletal and pose lock",
+"constraints": [
+"preserve shoulder width",
+"preserve hip angle",
+"preserve spine curvature",
+"preserve limb placement"
+],
+"recommended_weight": 1.0
+},
+"depth_control": {
+"model_type": "ZoeDepth",
+"purpose": "Depth, volume, and camera-to-body spatial lock",
+"constraints": [
+"preserve chest foreground dominance",
+"prevent flat or compressed depth",
+"maintain clear torso-to-background separation"
+],
+"recommended_weight": 0.8
+}
+},
+"negative_prompt": {
+"forbidden_elements": [
+"anatomy normalization",
+"body proportion averaging",
+"smaller bust than reference",
+"reduced chest volume",
+"flattened or compressed breasts",
+"tightened or lifted breasts",
+"slimmed torso",
+"aesthetic proportion correction",
+"beauty standard enforcement",
+"dataset-average female anatomy",
+"camera angles that reduce volume",
+"wide-angle distortion",
+"lens compression",
+"cropping that removes volume",
+"depth flattening",
+"mirror selfies",
+"phone-in-hand selfies",
+"reflections",
+"beautification filters",
+"skin smoothing",
+"plastic skin",
+"airbrushed texture",
+"stylized realism",
+"editorial fashion proportions",
+"naturalization of prominent features"
+]
+}
+}
